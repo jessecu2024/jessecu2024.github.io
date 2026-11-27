@@ -7,9 +7,9 @@ author_profile: true
 
 ## Trustworthy AI
 
-- **Jie Xu**, Zihan Wu, Wenbo Pan, et al., "When Does Training Data Matter? Dynamic Data Attribution via Window-Level Influence Estimation", EMNLP 2026.
+- **Jie Xu**, Zihan Wu, Wenbo Pan, et al., "[When Does Training Data Matter? Dynamic Data Attribution via Window-Level Influence Estimation](https://aclanthology.org/2026.emnlp-main.2256/)", EMNLP 2026.
 
-- **Jie Xu**\*, Zihan Wu\*, Yun Peng, et al., "No Isolated Evolution, No Blind Search: Memory-Guided Prompt Co-Evolution for Industrial Multi-Agent Vulnerability Detection", ASE 2026.
+- **Jie Xu**\*, Zihan Wu\*, Yun Peng, et al., "[No Isolated Evolution, No Blind Search: Memory-Guided Prompt Co-Evolution for Industrial Multi-Agent Vulnerability Detection](https://dl.acm.org/doi/pdf/10.1145/3832783.3834522)", ASE 2026.
 
 - **Jie Xu**, Zihan Wu, Wenbo Pan, et al., "[LMCleaner: Efficient and Certified Online Unlearning via Influence Propagation Truncation](https://openreview.net/pdf?id=g0Zm1TIrB1)", ICML 2026.
 
